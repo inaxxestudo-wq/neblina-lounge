@@ -1,0 +1,62 @@
+/* Versão imersiva: a cor do prato escolhido tinge a página inteira */
+@property --mundo{syntax:"<color>";inherits:true;initial-value:#23422c}
+:root{--mundo:#23422c;--breu:#0d0906;--noite:color-mix(in srgb,var(--mundo) 34%,var(--breu));--mata:color-mix(in srgb,var(--mundo) 56%,var(--breu));--mata-2:color-mix(in srgb,var(--mundo) 80%,var(--breu));--fio:color-mix(in srgb,var(--marfim) 24%,var(--mata));--marfim:#F6EEDD;--marfim-2:#D3C8B4;--latao:#E2B467;--latao-2:#F1CF94;
+--noite-0:color-mix(in srgb,var(--noite) 0%,transparent);--noite-6:color-mix(in srgb,var(--noite) 62%,transparent);--noite-9:color-mix(in srgb,var(--noite) 92%,transparent)}
+.previa{position:relative;z-index:21;height:34px;line-height:22px;white-space:nowrap}
+.topo__marca{display:grid;place-items:center;min-height:44px}.topo{margin-bottom:calc(-34px - var(--topo))}.previa,.topo{transition:--mundo .8s}.topo .botao--fino:not(.tem):not(:hover){background:color-mix(in srgb,var(--mundo) 60%,transparent)}
+.cena{--p:0;--lado:min(75svh,52vw);--cy:55%;position:relative;overflow:clip;background:var(--mundo);transition:--mundo .8s;touch-action:pan-y}
+.frente{position:relative;height:100svh;min-height:35rem;background:radial-gradient(circle at 50% var(--cy),color-mix(in srgb,var(--mundo) 78%,#ffd9a0) 0,var(--mundo) calc(var(--lado)*.92))}
+.palavra{position:absolute;inset:clamp(5.8rem,14svh,8.6rem) 0 auto;text-align:center;font-family:var(--titulo);line-height:.8;letter-spacing:-.03em;white-space:nowrap;font-size:17vw;color:var(--marfim)}.palavra span{display:inline-block}
+.mesa-p{position:absolute;left:calc(50% - var(--lado)/2);top:calc(var(--cy) + 4svh - var(--lado)/2);width:var(--lado);height:var(--lado)}
+.mesa-p img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;user-select:none}
+.chao{position:absolute;inset:38% 9% 2%;border-radius:50%;background:radial-gradient(closest-side,rgb(8 4 2/.72) 55%,rgb(8 4 2/0))}
+.mesa-p .viz{width:46%;height:46%;inset:15% auto auto;filter:brightness(.62)}.mesa-p .viz--a{left:calc(50% - 50vw - var(--lado)*.25)}.mesa-p .viz--b{left:calc(50% + 50vw - var(--lado)*.21)}
+.nevoa{position:absolute;inset:0 0 auto;width:100%;height:100svh;min-height:35rem;max-width:none;pointer-events:none}
+.textos{position:absolute;inset:0 0 auto;height:100svh;min-height:35rem;pointer-events:none}.textos :is(a,button){pointer-events:auto}
+.casa-t,.ficha{position:absolute;bottom:clamp(1.5rem,6svh,3.6rem)}
+.casa-t{left:max(var(--gut),calc((100% - 1500px)/2));width:min(23vw,340px)}.casa-t h1{font-size:clamp(1.9rem,2.7vw,3rem);line-height:1.02;margin:0;max-width:none;text-wrap:balance}
+.estado{margin:14px 0 20px}.casa-t .acoes{gap:10px}.casa-t .botao{padding-inline:22px}
+.ficha{right:max(var(--gut),calc((100% - 1500px)/2));width:min(23vw,330px)}.ficha h2{font-size:clamp(1.6rem,2vw,2.2rem);line-height:1.05}.ficha p{margin-top:8px;line-height:1.4;color:var(--marfim)}
+.ficha__c{display:flex;align-items:center;justify-content:space-between;margin-top:12px;padding-top:10px;border-top:1px solid color-mix(in srgb,var(--marfim) 40%,transparent)}#p-p{font-size:1.5rem}
+.ficha .qtd button::before,.troca .seta{border-color:var(--marfim)}.troca{display:flex;align-items:center;gap:14px;margin-top:12px}.troca .seta:active{transform:scale(.94)}
+.nova .prato{animation:sai-da-neblina 1s var(--curva)}@keyframes sai-da-neblina{from{transform:translateY(9%) scale(.86)}}
+.nova .palavra span{animation:palavra .9s var(--curva)}@keyframes palavra{from{transform:translateY(22%);opacity:0}}
+/* peças soltas: x e y medidos a partir do centro da panela, em partes do tamanho dela */
+.soltas{position:absolute;left:50%;top:calc(var(--cy) + 4svh);width:0;height:0;pointer-events:none}
+.soltas img{position:absolute;max-width:none;width:calc(var(--lado)*var(--t)*var(--k,1));left:calc(var(--lado)*var(--x));top:calc(var(--lado)*var(--y));translate:-50% calc(-50% - var(--p)*var(--f)*90svh);rotate:var(--r)}
+.s0{--x:-.6;--y:-.17;--f:1.5}.s1{--x:.62;--y:-.14;--f:1.2}.s2{--x:-.74;--y:-.03;--f:.8;--k:.8}.s3{--x:.73;--y:-.01;--f:.6;--k:.7}
+.nova .soltas img{animation:solta .9s var(--curva) backwards}.nova .s1{animation-delay:.05s!important}.nova .s2{animation-delay:.1s!important}.nova .s3{animation-delay:.15s!important}
+@keyframes solta{from{left:0;top:0;opacity:0;scale:.4}}
+.vista{position:relative;height:80svh;min-height:26rem;overflow:clip}.vista img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.vista::after{content:"";position:absolute;inset:0;background:linear-gradient(var(--noite-6),var(--noite-0) 34%,var(--noite-0) 66%,var(--mata))}
+.vista__t{position:absolute;z-index:1;inset:calc(var(--topo) + 6svh) var(--gut) auto;text-align:center}.vista__t h2{max-width:13ch;margin:0 auto 18px;font-size:clamp(2.7rem,1.4rem + 5vw,6.4rem)}
+/* no HTML a vista vem antes; sem a cena presa ela aparece depois dos pratos */
+.cena{display:flex;flex-direction:column}.vista{order:2}
+
+@media (prefers-reduced-motion:no-preference) and (min-height:500px){
+.js .trilha{height:255svh}.js .cena{display:block;position:sticky;top:0;height:100svh}
+.js :is(.frente,.nevoa,.textos,.vista){position:absolute;inset:0;height:100%;min-height:0}
+.js .frente{opacity:calc((.33 - var(--p))*12)}
+.js .mesa-p{transform:translateY(calc(var(--p)*30svh)) scale(calc(1 - var(--p)*.7))}.js .palavra{transform:translateY(calc(var(--p)*-14svh))}
+.js .chegou .frente,.js .foi .textos{visibility:hidden}.js .textos{opacity:calc(1 - var(--p)*6)}
+.js .vista img{transform:scale(calc(1.22 - var(--p)*.2))}
+.js .vista__t{opacity:0;transition:opacity .5s}.js .chegou .vista__t{opacity:1;z-index:2}}
+
+.painel:focus-visible{outline-offset:-4px}.rodape__g a,.rodape__f a,.casa li a{min-height:44px;display:inline-flex;align-items:center}.rodape__g a{display:flex}
+@media(max-width:1100px) and (min-width:761px){.casa-t,.ficha{width:29vw}.cena{--lado:min(62svh,64vw);--cy:46%}.s0{--x:-.44;--y:-.37}.s1{--x:.55;--y:.27}.s2,.s3{display:none}}
+@media(min-width:801px) and (max-width:1200px){.painel b{font-size:1.4rem}.painel span{left:14px;max-width:calc(100% - 20px)}}
+@media(max-width:800px){.paineis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);height:auto;overflow:visible}.painel,.painel.on{height:240px}.painel::after{inset:15% 0 0}.painel span{left:16px;bottom:16px;max-width:calc(100% - 28px)}}
+@media(max-width:760px){
+.cena{--lado:min(104vw,49svh);--cy:39%}.mesa-p{top:calc(var(--cy) - var(--lado)/2)}
+.palavra{inset:7.2rem 0 auto}.mesa-p .viz{display:none}.soltas{top:var(--cy)}.s0{--x:-.415;--y:-.285;--k:.68}.s1{--x:.395;--y:.33;--k:.7}.s2,.s3{display:none}
+.casa-t{inset:auto 20px max(18px,env(safe-area-inset-bottom));width:auto}.casa-t h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.casa-t .estado{position:static;text-align:center;margin:0 0 10px}
+.casa-t .acoes{display:grid;grid-template-columns:1fr 1fr}.casa-t .botao{padding-inline:8px}
+.ficha{inset:auto 20px 122px;width:auto}.ficha h2{font-size:1.8rem}.ficha p{margin-top:4px;min-height:2.8em}.ficha__c{margin-top:8px;padding-top:6px}
+.troca{position:absolute;right:0;bottom:calc(100% + 8px);left:0;justify-content:space-between;margin:0}.troca .seta{background:var(--noite-6)}.troca span{display:none}}
+@media(max-width:760px) and (max-height:700px){.cena{--lado:min(82vw,40svh);--cy:39%}.palavra{top:6.4rem}.s0{--x:-.55;--y:-.06;--k:1}.s1{--x:.61;--y:-.02;--k:1}.ficha{bottom:84px}.ficha h2{font-size:1.45rem}.casa-t .estado{display:none}.ficha p{font-size:1rem}}
+@media(max-height:499px){.soltas{display:none}.cena{--lado:min(18.8rem,36vw);--cy:calc(8.1rem + var(--lado)/2)}.mesa-p{top:calc(var(--cy) - var(--lado)/2)}:is(.frente,.nevoa,.textos){height:28rem;min-height:0}.palavra{inset:6.6rem 0 auto}.mesa-p .viz{display:none}
+.casa-t,.ficha{inset:13.2rem auto auto 32px;width:27vw}.casa-t h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.casa-t .estado{margin:0 0 10px}.casa-t .botao{min-height:46px;padding:8px 16px}
+.ficha{left:auto;right:32px}.ficha h2{font-size:1.4rem}.ficha p{font-size:1rem;line-height:1.3}.ficha__c{margin-top:6px;padding-top:4px}.ficha .troca{position:absolute;margin:0;top:6rem;width:min(19rem,36vw);left:calc(32px - 23vw - min(9.5rem,18vw));justify-content:space-between}.troca span{display:none}.troca .seta{width:46px;height:46px;background:var(--noite-6)}.painel.on i{white-space:normal}}
+@media(max-width:760px) and (max-height:499px){.cena{--lado:33vw}.casa-t,.ficha{top:12.2rem}.ficha{width:28vw}.ficha h2{font-size:1.3rem}.ficha p{min-height:0}.casa-t .acoes{display:flex;flex-direction:column;align-items:flex-start}.casa-t .botao{padding-inline:14px}.ficha .qtd{translate:-12px}.ficha .troca{width:34vw;left:calc(32px - 22vw - 17vw)}}
+@media(min-width:1001px) and (max-height:700px){.mesa-p .viz{top:2%}.s2,.s3{display:none}}
+@media(prefers-reduced-motion:reduce){.nova .prato,.nova .palavra span,.nova .soltas img{animation:none!important}}

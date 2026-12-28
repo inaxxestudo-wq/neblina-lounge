@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Neblina Lounge, restaurante e bar em Aratuba, CE</title>
+<meta name="description" content="Refeições, petiscos, drinks e música ao vivo na Serra de Baturité. Veja o cardápio com preços e peça sua mesa. Quarta a domingo, das 11h às 23h, no Shopping Doca Mall.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#23422C">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Neblina Lounge, proposta de página">
+<meta property="og:description" content="Restaurante e bar em Aratuba, CE. Cardápio com preços, música ao vivo e pedido de mesa.">
+<meta property="og:url" content="https://inaxxestudo-wq.github.io/neblina-lounge/">
+<meta property="og:image" content="https://inaxxestudo-wq.github.io/neblina-lounge/img/previa-link-1.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/forum.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilo.css">
+<link rel="stylesheet" href="css/imersivo.css">
+<script>document.documentElement.classList.add("js")</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BarOrPub","name":"Neblina Lounge","servesCuisine":"Brasileira","address":{"@type":"PostalAddress","streetAddress":"Travessa Silveira Góes, Shopping Doca Mall","addressLocality":"Aratuba","addressRegion":"CE","postalCode":"62762-000","addressCountry":"BR"},"geo":{"@type":"GeoCoordinates","latitude":-4.4185613,"longitude":-39.04693},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"23:00"},"sameAs":["https://www.instagram.com/neblinaaratuba/"]}</script>
+</head>
+<body>
+<a class="pula" href="#cardapio">Ir para o cardápio</a>
+<p class="previa">Proposta de página, ainda não é o site oficial.</p>
+<header class="topo" id="topo">
+  <nav class="topo__n" aria-label="Principal"><a href="#cardapio">Cardápio</a><a href="#musica">Música</a><a href="#casa">A casa</a><a href="#visite">Visite</a></nav>
+  <a class="topo__marca" href="#inicio"><img src="img/logo-marfim.webp" width="528" height="360" alt="Neblina Lounge, início"></a>
+  <button type="button" class="botao botao--fino" data-mesa>Reservar</button>
+</header>
+
+<main>
+<!-- A CENA: a trilha alta dá o tempo; .cena fica presa por CSS (sticky), sem mexer na rolagem -->
+<section class="trilha" id="inicio" aria-label="Pratos da casa">
+  <div class="cena">
+    <div class="vista"><picture><source media="(max-width:760px)" srcset="img/serra-p-noite.webp"><img src="img/serra-noite.webp" width="1741" height="732" loading="lazy" alt="Aratuba vista do alto ao anoitecer, com a neblina sobre a serra"></picture>
+      <div class="vista__t"><h2>Aratuba, vista de cima da neblina</h2><p>Quarta a domingo, das 11h às 23h, no Shopping Doca Mall.</p></div></div>
+    <div class="frente">
+      <p class="palavra" aria-hidden="true"><span>Carne de sol</span></p>
+      <div class="soltas" aria-hidden="true"></div>
+      <div class="mesa-p"><img class="viz viz--a" alt="" hidden><img class="viz viz--b" alt="" hidden><span class="chao"></span><img class="prato" src="img/prato-carne.webp" width="1200" height="1200" alt="Carne de sol com macaxeira cremosa na panela" fetchpriority="high"></div>
+    </div>
+    <canvas class="nevoa" aria-hidden="true"></canvas>
+    <div class="textos">
+      <div class="casa-t"><h1>Sente-se. A&nbsp;neblina já&nbsp;vem.</h1><p class="estado" id="estado">Quarta a domingo, das 11h às 23h</p>
+        <div class="acoes"><button type="button" class="botao" data-mesa>Reservar mesa</button><a class="botao botao--linha" href="#cardapio">Ver o cardápio</a></div></div>
+      <div class="ficha"><div class="ficha__t" aria-live="polite"><h2 id="p-n">Carne de sol com macaxeira cremosa</h2><p id="p-d">300 g de carne de sol, macaxeira cremosa e ovos de codorna</p></div>
+        <div class="ficha__c"><span id="p-p">R$ 64,90</span><span id="p-q"></span></div>
+        <div class="troca" hidden><button type="button" class="seta" data-passo="-1" aria-label="Prato anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><span id="p-k">1 de 4</span><button type="button" class="seta" data-passo="1" aria-label="Próximo prato"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="card" id="cardapio" aria-labelledby="t-card">
+  <div class="cx card__topo"><h2 id="t-card">O cardápio</h2>
+    <label class="busca"><span class="so-leitor">Buscar no cardápio</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg><input type="search" id="busca" placeholder="Buscar prato ou bebida" autocomplete="off"></label></div>
+  <nav class="abas" id="abas" aria-label="Partes do cardápio"><div class="abas__r"><a href="#c-petiscos" data-aba="petiscos">Petiscos</a><a href="#c-refeicoes" data-aba="refeicoes">Refeições</a><a href="#c-massas" data-aba="massas">Massas e saladas</a><a href="#c-sobremesas" data-aba="sobremesas">Sobremesas</a><a href="#c-drinks" data-aba="drinks">Drinks</a><a href="#c-cervejas" data-aba="cervejas">Chopes e cervejas</a><a href="#c-vinhos" data-aba="vinhos">Vinhos</a><a href="#c-destilados" data-aba="destilados">Destilados</a><a href="#c-sem-alcool" data-aba="sem-alcool">Sem álcool</a></div></nav>
+  <div class="cx card__lista" id="lista"><div class="cat" id="c-petiscos" data-cat="petiscos"><figure class="cat__f"><img src="img/picanha-c.webp" alt="Picanha trinchada com fritas" style="object-position:50% 60%" loading="lazy"><figcaption><h3 class="cat__t">Petiscos</h3></figcaption></figure><div class="cat__l"><section class="grupo"><h4 class="grupo__t">Para compartilhar</h4><ul><li class="item"><div class="item__t"><h5>Bolinhas de peixe</h5><p>12 unidades</p></div><span class="preco" data-id="bolinhas-de-peixe-petisco" data-v="2990" data-n="Bolinhas de peixe (petisco)">R$ 29,90</span></li>
+<li class="item"><div class="item__t"><h5>Bolinhas de queijo</h5><p>12 unidades</p></div><span class="preco" data-id="bolinhas-de-queijo-petisco" data-v="2790" data-n="Bolinhas de queijo (petisco)">R$ 27,90</span></li>
+<li class="item"><div class="item__t"><h5>Bolinhas de carne de sol</h5><p>12 unidades</p></div><span class="preco" data-id="bolinhas-de-carne-de-sol-petisco" data-v="2990" data-n="Bolinhas de carne de sol (petisco)">R$ 29,90</span></li>
+<li class="item"><div class="item__t"><h5>Carne de sol</h5><p>300 g, com macaxeira ou batata frita</p></div><span class="preco" data-id="carne-de-sol-petisco" data-v="4890" data-n="Carne de sol (petisco)">R$ 48,90</span></li>
+<li class="item"><div class="item__t"><h5>Calabresa acebolada</h5><p>300 g</p></div><span class="preco" data-id="calabresa-acebolada-petisco" data-v="2990" data-n="Calabresa acebolada (petisco)">R$ 29,90</span></li>
+<li class="item"><div class="item__t"><h5>Macaxeira frita</h5><p>300 g</p></div><span class="preco" data-id="macaxeira-frita-petisco" data-v="1790" data-n="Macaxeira frita (petisco)">R$ 17,90</span></li>
+<li class="item"><div class="item__t"><h5>Batata frita com molho de bacon</h5><p>300 g</p></div><span class="preco" data-id="batata-frita-com-molho-de-bacon-petisco" data-v="2000" data-n="Batata frita com molho de bacon (petisco)">R$ 20,00</span></li>
+<li class="item"><div class="item__t"><h5>Batata frita com cheddar</h5><p>300 g</p></div><span class="preco" data-id="batata-frita-com-cheddar-petisco" data-v="2490" data-n="Batata frita com cheddar (petisco)">R$ 24,90</span></li>
+<li class="item"><div class="item__t"><h5>Macaxeira gourmet</h5><p>300 g</p></div><span class="preco" data-id="macaxeira-gourmet-petisco" data-v="2490" data-n="Macaxeira gourmet (petisco)">R$ 24,90</span></li>
+<li class="item"><div class="item__t"><h5>Camarão empanado</h5><p>10 unidades</p></div><span class="preco" data-id="camarao-empanado-petisco" data-v="5000" data-n="Camarão empanado (petisco)">R$ 50,00</span></li>
+<li class="item"><div class="item__t"><h5>Pão de alho</h5><p>Unidade</p></div><span class="preco" data-id="pao-de-alho-petisco" data-v="1200" data-n="Pão de alho (petisco)">R$ 12,00</span></li>
+<li class="item"><div class="item__t"><h5>Churros</h5><p>12 unidades: doce de leite, chocolate ou sortidos</p></div><span class="preco" data-id="churros-petisco" data-v="1490" data-n="Churros (petisco)">R$ 14,90</span></li></ul></section>
+<section class="grupo"><h4 class="grupo__t">Especiais</h4><ul><li class="item"><div class="item__t"><h5>Carne de sol com macaxeira cremosa</h5><p>300 g de carne de sol, macaxeira cremosa e ovos de codorna</p></div><span class="preco" data-id="carne-de-sol-com-macaxeira-cremosa-petisco" data-v="6490" data-n="Carne de sol com macaxeira cremosa (petisco)">R$ 64,90</span></li>
+<li class="item"><div class="item__t"><h5>Feijão-verde especial</h5><p>500 g, com carne de sol desfiada e queijo frito</p></div><span class="preco" data-id="feijao-verde-especial-petisco" data-v="4990" data-n="Feijão-verde especial (petisco)">R$ 49,90</span></li>
+<li class="item"><div class="item__t"><h5>Picanha trinchada</h5><p>300 g de picanha, fritas e alho frito</p></div><span class="preco" data-id="picanha-trinchada-petisco" data-v="8990" data-n="Picanha trinchada (petisco)">R$ 89,90</span></li>
+<li class="item"><div class="item__t"><h5>Camarão ao alho e óleo</h5><p>500 g de camarão</p></div><span class="preco" data-id="camarao-ao-alho-e-oleo-petisco" data-v="6490" data-n="Camarão ao alho e óleo (petisco)">R$ 64,90</span></li>
+<li class="item"><div class="item__t"><h5>Costela suína com macaxeira</h5><p>300 g de costela suína</p></div><span class="preco" data-id="costela-suina-com-macaxeira-petisco" data-v="3990" data-n="Costela suína com macaxeira (petisco)">R$ 39,90</span></li></ul></section></div></div>
+<div class="cat" id="c-refeicoes" data-cat="refeicoes"><figure class="cat__f"><img src="img/camarao-c.webp" alt="Camarão internacional" style="object-position:50% 40%" loading="lazy"><figcaption><h3 class="cat__t">Refeições</h3></figcaption></figure><div class="cat__l"><section class="grupo"><h4 class="grupo__t">Pratos individuais</h4><ul><li class="item"><div class="item__t"><h5>Carne de sol</h5><p>200 g, com baião de dois e macaxeira</p></div><span class="preco" data-id="carne-de-sol-individual" data-v="3590" data-n="Carne de sol (individual)">R$ 35,90</span></li>
+<li class="item"><div class="item__t"><h5>Filé à parmegiana</h5><p>200 g, com purê de batatas e espaguete ao molho da casa</p></div><span class="preco" data-id="file-a-parmegiana-individual" data-v="4490" data-n="Filé à parmegiana (individual)">R$ 44,90</span></li>
+<li class="item"><div class="item__t"><h5>Frango grelhado</h5><p>200 g, com arroz e batata frita</p></div><span class="preco" data-id="frango-grelhado-individual" data-v="3490" data-n="Frango grelhado (individual)">R$ 34,90</span></li>
+<li class="item"><div class="item__t"><h5>Filé de peixe</h5><p>200 g, com arroz, salada e batata frita</p></div><span class="preco" data-id="file-de-peixe-individual" data-v="3590" data-n="Filé de peixe (individual)">R$ 35,90</span></li>
+<li class="item"><div class="item__t"><h5>Costela suína</h5><p>200 g, com arroz e batata frita</p></div><span class="preco" data-id="costela-suina-individual" data-v="5990" data-n="Costela suína (individual)">R$ 59,90</span></li>
+<li class="item"><div class="item__t"><h5>Picanha suína</h5><p>200 g, com baião ou arroz e batata frita</p></div><span class="preco" data-id="picanha-suina-individual" data-v="3990" data-n="Picanha suína (individual)">R$ 39,90</span></li>
+<li class="item"><div class="item__t"><h5>Peixe à delícia</h5><p>200 g de peixe branco, com arroz e crispy</p></div><span class="preco" data-id="peixe-a-delicia-individual" data-v="5990" data-n="Peixe à delícia (individual)">R$ 59,90</span></li></ul></section>
+<section class="grupo"><h4 class="grupo__t">Para duas pessoas</h4><ul><li class="item"><div class="item__t"><h5>Arroz de camarão</h5><p>300 g de camarão</p></div><span class="preco" data-id="arroz-de-camarao-para-dois" data-v="10000" data-n="Arroz de camarão (para dois)">R$ 100,00</span></li>
+<li class="item"><div class="item__t"><h5>Camarão internacional</h5><p>300 g de camarão, arroz, molho branco e crispy</p></div><span class="preco" data-id="camarao-internacional-para-dois" data-v="12000" data-n="Camarão internacional (para dois)">R$ 120,00</span></li>
+<li class="item"><div class="item__t"><h5>Filé ao molho madeira</h5><p>350 g, com batata frita e arroz à piamontese</p></div><span class="preco" data-id="file-ao-molho-madeira-para-dois" data-v="12000" data-n="Filé ao molho madeira (para dois)">R$ 120,00</span></li>
+<li class="item"><div class="item__t"><h5>Picanha</h5><p>350 g, com arroz de alho ou baião de feijão-verde e fritas</p></div><span class="preco" data-id="picanha-para-dois" data-v="12990" data-n="Picanha (para dois)">R$ 129,90</span></li>
+<li class="item"><div class="item__t"><h5>Filé ao molho roquefort</h5><p>350 g, com arroz branco e batatas salteadas</p></div><span class="preco" data-id="file-ao-molho-roquefort-para-dois" data-v="12990" data-n="Filé ao molho roquefort (para dois)">R$ 129,90</span></li>
+<li class="item"><div class="item__t"><h5>Frango grelhado</h5><p>350 g, com arroz, fritas e salada verde</p></div><span class="preco" data-id="frango-grelhado-para-dois" data-v="7990" data-n="Frango grelhado (para dois)">R$ 79,90</span></li>
+<li class="item"><div class="item__t"><h5>Peixe à delícia</h5><p>350 g de peixe branco, com arroz e crispy</p></div><span class="preco" data-id="peixe-a-delicia-para-dois" data-v="10990" data-n="Peixe à delícia (para dois)">R$ 109,90</span></li>
+<li class="item"><div class="item__t"><h5>Filé à parmegiana</h5><p>350 g, com purê de batatas e espaguete ao molho da casa</p></div><span class="preco" data-id="file-a-parmegiana-para-dois" data-v="12000" data-n="Filé à parmegiana (para dois)">R$ 120,00</span></li></ul></section></div></div>
+<div class="cat" id="c-massas" data-cat="massas"><figure class="cat__f"><img src="img/massa-camarao-c.webp" alt="Massa com camarão" style="object-position:50% 50%" loading="lazy"><figcaption><h3 class="cat__t">Massas e saladas</h3></figcaption></figure><div class="cat__l"><section class="grupo"><h4 class="grupo__t">Massas <small>Fettuccine ou espaguete, 400 g</small></h4><ul><li class="item"><div class="item__t"><h5>Massa à francesa com filé</h5></div><span class="preco" data-id="massa-a-francesa-com-file" data-v="4490" data-n="Massa à francesa com filé">R$ 44,90</span></li>
+<li class="item"><div class="item__t"><h5>Massa com camarão</h5></div><span class="preco" data-id="massa-com-camarao" data-v="4990" data-n="Massa com camarão">R$ 49,90</span></li>
+<li class="item"><div class="item__t"><h5>Massa com frango</h5></div><span class="preco" data-id="massa-com-frango" data-v="3590" data-n="Massa com frango">R$ 35,90</span></li>
+<li class="item"><div class="item__t"><h5>Massa à nordestina</h5><p>Carne de sol, molho branco e ovos de codorna</p></div><span class="preco" data-id="massa-a-nordestina" data-v="4690" data-n="Massa à nordestina">R$ 46,90</span></li>
+<li class="item"><div class="item__t"><h5>Carbonara</h5><p>Espaguete com queijo parmesão, bacon e ovos</p></div><span class="preco" data-id="carbonara" data-v="4990" data-n="Carbonara">R$ 49,90</span></li></ul></section>
+<section class="grupo"><h4 class="grupo__t">Saladas</h4><ul><li class="item"><div class="item__t"><h5>Salada Caesar</h5></div><span class="preco" data-id="salada-caesar" data-v="2790" data-n="Salada Caesar">R$ 27,90</span></li>
+<li class="item"><div class="item__t"><h5>Salada de camarão</h5></div><span class="preco" data-id="salada-de-camarao" data-v="4290" data-n="Salada de camarão">R$ 42,90</span></li>
+<li class="item"><div class="item__t"><h5>Salada de maionese</h5></div><span class="preco" data-id="salada-de-maionese" data-v="1990" data-n="Salada de maionese">R$ 19,90</span></li></ul></section></div></div>
+<div class="cat" id="c-sobremesas" data-cat="sobremesas"><figure class="cat__f"><img src="img/brownie-c.webp" alt="Brownie com sorvete" style="object-position:50% 50%" loading="lazy"><figcaption><h3 class="cat__t">Sobremesas</h3></figcaption></figure><div class="cat__l"><section class="grupo"><h4 class="grupo__t">Para terminar</h4><ul><li class="item"><div class="item__t"><h5>Brownie com sorvete</h5></div><span class="preco" data-id="brownie-com-sorvete" data-v="1290" data-n="Brownie com sorvete">R$ 12,90</span></li>
+<li class="item"><div class="item__t"><h5>Pudim</h5></div><span class="preco" data-id="pudim" data-v="1290" data-n="Pudim">R$ 12,90</span></li>
+<li class="item"><div class="item__t"><h5>Doce de leite com churros</h5></div><span class="preco" data-id="doce-de-leite-com-churros" data-v="1790" data-n="Doce de leite com churros">R$ 17,90</span></li></ul></section></div></div>
+<div class="cat" id="c-drinks" data-cat="drinks"><figure class="cat__f"><img src="img/drink-maracuja.webp" alt="Drink de maracujá" style="object-position:45% 50%" loading="lazy"><figcaption><h3 class="cat__t">Drinks</h3></figcaption></figure><div class="cat__l"><section class="grupo"><h4 class="grupo__t">Especiais da casa</h4><ul><li class="item"><div class="item__t"><h5>Alvorecer</h5><p>Vodka, licor de menta, limão e refrigerante de limão</p></div><span class="preco" data-id="alvorecer" data-v="1800" data-n="Alvorecer">R$ 18,00</span></li>
+<li class="item"><div class="item__t"><h5>Brisa da Serra</h5><p>Vodka, xarope de tangerina, limão e refrigerante de limão</p></div><span class="preco" data-id="brisa-da-serra" data-v="1800" data-n="Brisa da Serra">R$ 18,00</span></li>
+<li class="item"><div class="item__t"><h5>Tentação da Serra</h5><p>Cachaça, maracujá, pimenta e açúcar</p></div><span class="preco" data-id="tentacao-da-serra" data-v="1800" data-n="Tentação da Serra">R$ 18,00</span></li></ul></section>
+<section class="grupo"><h4 class="grupo__t">Sem álcool</h4><ul><li class="item"><div class="item__t"><h5>Brisa de Maracujá</h5><p>Maracujá, gengibre, açúcar e refrigerante de limão</p></div><span class="preco" data-id="brisa-de-maracuja" data-v="2000" data-n="Brisa de Maracujá">R$ 20,00</span></li>
+<li class="item"><div class="item__t"><h5>Elixir da Natureza</h5><p>Limão, gengibre e refrigerante de limão</p></div><span class="preco" data-id="elixir-da-natureza" data-v="2000" data-n="Elixir da Natureza">R$ 20,00</span></li>
+<li class="item"><div class="item__t"><h5>Bruma Tropical</h5><p>Abacaxi, gengibre, açúcar e refrigerante de limão</p></div><span class="preco" data-id="bruma-tropical" data-v="2000" data-n="Bruma Tropical">R$ 20,00</span></li>
+<li class="item"><div class="item__t"><h5>Soda Italiana</h5><p>Maracujá, limão ou abacaxi</p></div><span class="preco" data-id="soda-italiana" data-v="2000" data-n="Soda Italiana">R$ 20,00</span></li></ul></section>
+<section class="grupo"><h4 class="grupo__t">Clássicos <small>400 ml</small></h4><ul><li class="item"><div class="item__t"><h5>Caipirinha</h5><p>Limão, abacaxi ou maracujá, açúcar e cachaça</p></div><span class="preco" data-id="caipirinha" data-v="1500" data-n="Caipirinha">R$ 15,00</span></li>
+<li class="item"><div class="item__t"><h5>Caipiroska</h5><p>Limão, abacaxi ou maracujá, açúcar e vodka</p></div><span class="preco" data-id="caipiroska" data-v="1800" data-n="Caipiroska">R$ 18,00</span></li>
+<li class="item"><div class="item__t"><h5>Mojito</h5><p>Rum, açúcar, limão, hortelã e água com gás</p></div><span class="preco" data-id="mojito" data-v="1900" data-n="Mojito">R$ 19,00</span></li>
+<li class="item"><div class="item__t"><h5>Gin Tropical</h5><p>Gin, grenadine e água tônica</p></div><span class="preco" data-id="gin-tropical" data-v="2800" data-n="Gin Tropical">R$ 28,00</span></li>
+<li class="item"><div class="item__t"><h5>Sex on the Beach</h5><p>Vodka, licor de pêssego, suco de laranja e grenadine</p></div><span class="preco" data-id="sex-on-the-beach" data-v="2800" data-n="Sex on the Beach">R$ 28,00</span></li>
+<li class="item"><div class="item__t"><h5>Lagoa Azul</h5><p>Vodka, curaçau blue, limão e refrigerante de limão</p></div><span class="preco" data-id="lagoa-azul" data-v="2500" data-n="Lagoa Azul">R$ 25,00</span></li>
+<li class="item"><div class="item__t"><h5>Tequila Sunrise</h5><p>Tequila, suco de laranja e grenadine</p></div><span class="preco" data-id="tequila-sunrise" data-v="2800" data-n="Tequila Sunrise">R$ 28,00</span></li></ul></section>
+<section class="grupo"><h4 class="grupo__t">Bebida mista</h4><ul><li class="item"><div class="item__t"><h5>Negroni</h5></div><span class="preco" data-id="negroni" data-v="2800" data-n="Negroni">R$ 28,00</span></li></ul></section></div></div>
+<div class="cat" id="c-cervejas" data-cat="cervejas"><figure class="cat__f"><img src="img/chope-vinho-c.webp" alt="Chope de vinho" style="object-position:40% 50%" loading="lazy"><figcaption><h3 class="cat__t">Chopes e cervejas</h3></figcaption></figure><div class="cat__l"><section class="grupo"><h4 class="grupo__t">Chopes Turatti <small>Caneca de 350 ml</small></h4><ul><li class="item"><div class="item__t"><h5>Chope Lager</h5></div><span class="preco" data-id="chope-lager" data-v="1000" data-n="Chope Lager">R$ 10,00</span></li>
+<li class="item"><div class="item__t"><h5>Chope Pilsen</h5></div><span class="preco" data-id="chope-pilsen" data-v="1200" data-n="Chope Pilsen">R$ 12,00</span></li>
+<li class="item"><div class="item__t"><h5>Chope de vinho</h5></div><span class="preco" data-id="chope-de-vinho" data-v="1200" data-n="Chope de vinho">R$ 12,00</span></li></ul></section>
+<section class="grupo"><h4 class="grupo__t">Ice <small>275 ml</small></h4><ul><li class="item"><div class="item__t"><h5>Smirnoff Ice</h5></div><span class="preco" data-id="smirnoff-ice" data-v="1100" data-n="Smirnoff Ice">R$ 11,00</span></li>
+<li class="item"><div class="item__t"><h5>Cabaré Ice</h5></div><span class="preco" data-id="cabare-ice" data-v="1100" data-n="Cabaré Ice">R$ 11,00</span></li></ul></section>
+<section class="grupo"><h4 class="grupo__t">Cervejas</h4><ul><li class="item item--v"><div class="item__t"><h5>Heineken</h5></div><div class="vars"><div class="var"><span>330 ml</span><span class="preco" data-id="heineken-330-ml" data-v="1300" data-n="Heineken (330 ml)">R$ 13,00</span></div><div class="var"><span>600 ml</span><span class="preco" data-id="heineken-600-ml" data-v="1890" data-n="Heineken (600 ml)">R$ 18,90</span></div></div></li>
+<li class="item"><div class="item__t"><h5>Heineken 0,0</h5><p>Sem álcool, 330 ml</p></div><span class="preco" data-id="heineken-0-0" data-v="1200" data-n="Heineken 0,0">R$ 12,00</span></li>
+<li class="item"><div class="item__t"><h5>Amstel Ultra</h5><p>275 ml</p></div><span class="preco" data-id="amstel-ultra" data-v="1100" data-n="Amstel Ultra">R$ 11,00</span></li>
+<li class="item"><div class="item__t"><h5>Spaten</h5><p>355 ml</p></div><span class="preco" data-id="spaten" data-v="1200" data-n="Spaten">R$ 12,00</span></li>
+<li class="item"><div class="item__t"><h5>Stella Artois</h5><p>330 ml</p></div><span class="preco" data-id="stella-artois" data-v="1300" data-n="Stella Artois">R$ 13,00</span></li>
+<li class="item"><div class="item__t"><h5>Corona Extra</h5><p>330 ml</p></div><span class="preco" data-id="corona-extra" data-v="1400" data-n="Corona Extra">R$ 14,00</span></li>
+<li class="item"><div class="item__t"><h5>Budweiser</h5><p>330 ml</p></div><span class="preco" data-id="budweiser" data-v="1200" data-n="Budweiser">R$ 12,00</span></li>
+<li class="item"><div class="item__t"><h5>Praya</h5><p>330 ml</p></div><span class="preco" data-id="praya" data-v="1100" data-n="Praya">R$ 11,00</span></li>
+<li class="item"><div class="item__t"><h5>Baden Baden Pilsen artesanal</h5><p>600 ml</p></div><span class="preco" data-id="baden-baden-pilsen-artesanal" data-v="1790" data-n="Baden Baden Pilsen artesanal">R$ 17,90</span></li></ul></section></div></div>
+<div class="cat" id="c-vinhos" data-cat="vinhos"><figure class="cat__f"><img src="img/vinho.webp" alt="Taça de vinho tinto" style="object-position:50% 40%" loading="lazy"><figcaption><h3 class="cat__t">Vinhos</h3></figcaption></figure><div class="cat__l"><section class="grupo"><h4 class="grupo__t">Em garrafa</h4><ul><li class="item"><div class="item__t"><h5>Pérgola Seco</h5></div><span class="preco" data-id="pergola-seco-garrafa" data-v="4500" data-n="Pérgola Seco (garrafa)">R$ 45,00</span></li>
+<li class="item"><div class="item__t"><h5>Quinta do Morgado</h5></div><span class="preco" data-id="quinta-do-morgado-garrafa" data-v="3500" data-n="Quinta do Morgado (garrafa)">R$ 35,00</span></li>
+<li class="item"><div class="item__t"><h5>Vale das Videiras</h5></div><span class="preco" data-id="vale-das-videiras-garrafa" data-v="3500" data-n="Vale das Videiras (garrafa)">R$ 35,00</span></li>
+<li class="item"><div class="item__t"><h5>Trapiche Vineyards</h5><p>Cabernet Sauvignon, Argentina</p></div><span class="preco" data-id="trapiche-vineyards-garrafa" data-v="8500" data-n="Trapiche Vineyards (garrafa)">R$ 85,00</span></li>
+<li class="item"><div class="item__t"><h5>Trapiche Reserva Malbec</h5><p>Argentina</p></div><span class="preco" data-id="trapiche-reserva-malbec-garrafa" data-v="11000" data-n="Trapiche Reserva Malbec (garrafa)">R$ 110,00</span></li>
+<li class="item"><div class="item__t"><h5>Casillero del Diablo</h5><p>Cabernet Sauvignon, Chile</p></div><span class="preco" data-id="casillero-del-diablo-garrafa" data-v="11900" data-n="Casillero del Diablo (garrafa)">R$ 119,00</span></li>
+<li class="item"><div class="item__t"><h5>Vinho uva Carménère</h5><p>Consulte o rótulo disponível</p></div><span class="preco" data-id="vinho-uva-carmenere-garrafa" data-v="8500" data-n="Vinho uva Carménère (garrafa)">R$ 85,00</span></li>
+<li class="item"><div class="item__t"><h5>Infinitus Rosé</h5><p>Chile</p></div><span class="preco" data-id="infinitus-rose-garrafa" data-v="8500" data-n="Infinitus Rosé (garrafa)">R$ 85,00</span></li>
+<li class="item"><div class="item__t"><h5>Gato Negro</h5><p>Cabernet Sauvignon, Chile</p></div><span class="preco" data-id="gato-negro-garrafa" data-v="11990" data-n="Gato Negro (garrafa)">R$ 119,90</span></li>
+<li class="item"><div class="item__t"><h5>Toro Loco</h5><p>Espanha</p></div><span class="preco" data-id="toro-loco-garrafa" data-v="12990" data-n="Toro Loco (garrafa)">R$ 129,90</span></li>
+<li class="item"><div class="item__t"><h5>Periquita</h5><p>Portugal</p></div><span class="preco" data-id="periquita-garrafa" data-v="" data-n="Periquita (garrafa)">Consulte</span></li>
+<li class="item"><div class="item__t"><h5>Reservado Cabernet Sauvignon</h5><p>Meio seco, Chile</p></div><span class="preco" data-id="reservado-cabernet-sauvignon-garrafa" data-v="7500" data-n="Reservado Cabernet Sauvignon (garrafa)">R$ 75,00</span></li></ul></section>
+<section class="grupo"><h4 class="grupo__t">Em taça, frisante e rolha</h4><ul><li class="item"><div class="item__t"><h5>Vinho suave em taça</h5><p>150 ml</p></div><span class="preco" data-id="vinho-suave-em-taca" data-v="1500" data-n="Vinho suave em taça">R$ 15,00</span></li>
+<li class="item"><div class="item__t"><h5>Lambrusco</h5><p>Frisante, Itália</p></div><span class="preco" data-id="lambrusco" data-v="10000" data-n="Lambrusco">R$ 100,00</span></li>
+<li class="item"><div class="item__t"><h5>Taxa de rolha</h5><p>Para trazer o seu vinho</p></div><span class="preco" data-id="taxa-de-rolha" data-v="5000" data-n="Taxa de rolha">R$ 50,00</span></li></ul></section></div></div>
+<div class="cat" id="c-destilados" data-cat="destilados"><figure class="cat__f"><img src="img/copos.webp" alt="Dois copos com gelo" style="object-position:40% 50%" loading="lazy"><figcaption><h3 class="cat__t">Destilados</h3></figcaption></figure><div class="cat__l"><section class="grupo"><h4 class="grupo__t">Whiskies</h4><ul><li class="item item--v"><div class="item__t"><h5>Black &amp; White</h5></div><div class="vars"><div class="var"><span>Dose 50 ml</span><span class="preco" data-id="black-white-dose-50-ml" data-v="800" data-n="Black &amp; White (Dose 50 ml)">R$ 8,00</span></div><div class="var"><span>Garrafa</span><span class="preco" data-id="black-white-garrafa" data-v="12000" data-n="Black &amp; White (Garrafa)">R$ 120,00</span></div></div></li>
+<li class="item item--v"><div class="item__t"><h5>Red Label</h5></div><div class="vars"><div class="var"><span>Dose 50 ml</span><span class="preco" data-id="red-label-dose-50-ml" data-v="1200" data-n="Red Label (Dose 50 ml)">R$ 12,00</span></div><div class="var"><span>Garrafa</span><span class="preco" data-id="red-label-garrafa" data-v="13000" data-n="Red Label (Garrafa)">R$ 130,00</span></div></div></li>
+<li class="item item--v"><div class="item__t"><h5>Black Label</h5></div><div class="vars"><div class="var"><span>Dose 50 ml</span><span class="preco" data-id="black-label-dose-50-ml" data-v="1800" data-n="Black Label (Dose 50 ml)">R$ 18,00</span></div><div class="var"><span>Garrafa</span><span class="preco" data-id="black-label-garrafa" data-v="30000" data-n="Black Label (Garrafa)">R$ 300,00</span></div></div></li>
+<li class="item item--v"><div class="item__t"><h5>White Horse</h5></div><div class="vars"><div class="var"><span>Dose 50 ml</span><span class="preco" data-id="white-horse-dose-50-ml" data-v="1000" data-n="White Horse (Dose 50 ml)">R$ 10,00</span></div><div class="var"><span>Garrafa</span><span class="preco" data-id="white-horse-garrafa" data-v="12000" data-n="White Horse (Garrafa)">R$ 120,00</span></div></div></li>
+<li class="item item--v"><div class="item__t"><h5>Jack Daniel’s Old No. 7</h5></div><div class="vars"><div class="var"><span>Dose 50 ml</span><span class="preco" data-id="jack-daniels-old-no-7-dose-50-ml" data-v="1600" data-n="Jack Daniel’s Old No. 7 (Dose 50 ml)">R$ 16,00</span></div><div class="var"><span>Garrafa</span><span class="preco" data-id="jack-daniels-old-no-7-garrafa" data-v="21000" data-n="Jack Daniel’s Old No. 7 (Garrafa)">R$ 210,00</span></div></div></li>
+<li class="item item--v"><div class="item__t"><h5>Jack Daniel’s Fire</h5></div><div class="vars"><div class="var"><span>Dose 50 ml</span><span class="preco" data-id="jack-daniels-fire-dose-50-ml" data-v="1600" data-n="Jack Daniel’s Fire (Dose 50 ml)">R$ 16,00</span></div><div class="var"><span>Garrafa</span><span class="preco" data-id="jack-daniels-fire-garrafa" data-v="21000" data-n="Jack Daniel’s Fire (Garrafa)">R$ 210,00</span></div></div></li>
+<li class="item item--v"><div class="item__t"><h5>Jack Daniel’s Honey</h5></div><div class="vars"><div class="var"><span>Dose 50 ml</span><span class="preco" data-id="jack-daniels-honey-dose-50-ml" data-v="1600" data-n="Jack Daniel’s Honey (Dose 50 ml)">R$ 16,00</span></div><div class="var"><span>Garrafa</span><span class="preco" data-id="jack-daniels-honey-garrafa" data-v="21000" data-n="Jack Daniel’s Honey (Garrafa)">R$ 210,00</span></div></div></li>
+<li class="item item--v"><div class="item__t"><h5>Jack Daniel’s Apple</h5></div><div class="vars"><div class="var"><span>Dose 50 ml</span><span class="preco" data-id="jack-daniels-apple-dose-50-ml" data-v="1600" data-n="Jack Daniel’s Apple (Dose 50 ml)">R$ 16,00</span></div><div class="var"><span>Garrafa</span><span class="preco" data-id="jack-daniels-apple-garrafa" data-v="21000" data-n="Jack Daniel’s Apple (Garrafa)">R$ 210,00</span></div></div></li>
+<li class="item item--v"><div class="item__t"><h5>Jack Daniel’s Blackberry</h5></div><div class="vars"><div class="var"><span>Dose 50 ml</span><span class="preco" data-id="jack-daniels-blackberry-dose-50-ml" data-v="1600" data-n="Jack Daniel’s Blackberry (Dose 50 ml)">R$ 16,00</span></div><div class="var"><span>Garrafa</span><span class="preco" data-id="jack-daniels-blackberry-garrafa" data-v="21000" data-n="Jack Daniel’s Blackberry (Garrafa)">R$ 210,00</span></div></div></li>
+<li class="item item--v"><div class="item__t"><h5>Chivas Regal 12 anos</h5></div><div class="vars"><div class="var"><span>Dose 50 ml</span><span class="preco" data-id="chivas-regal-12-anos-dose-50-ml" data-v="1200" data-n="Chivas Regal 12 anos (Dose 50 ml)">R$ 12,00</span></div><div class="var"><span>Garrafa</span><span class="preco" data-id="chivas-regal-12-anos-garrafa" data-v="19000" data-n="Chivas Regal 12 anos (Garrafa)">R$ 190,00</span></div></div></li>
+<li class="item item--v"><div class="item__t"><h5>Old Parr 12 anos</h5></div><div class="vars"><div class="var"><span>Dose 50 ml</span><span class="preco" data-id="old-parr-12-anos-dose-50-ml" data-v="1700" data-n="Old Parr 12 anos (Dose 50 ml)">R$ 17,00</span></div><div class="var"><span>Garrafa</span><span class="preco" data-id="old-parr-12-anos-garrafa" data-v="30000" data-n="Old Parr 12 anos (Garrafa)">R$ 300,00</span></div></div></li>
+<li class="item item--v"><div class="item__t"><h5>Buchanan’s Deluxe 12 anos</h5></div><div class="vars"><div class="var"><span>Dose 50 ml</span><span class="preco" data-id="buchanans-deluxe-12-anos-dose-50-ml" data-v="1700" data-n="Buchanan’s Deluxe 12 anos (Dose 50 ml)">R$ 17,00</span></div><div class="var"><span>Garrafa</span><span class="preco" data-id="buchanans-deluxe-12-anos-garrafa" data-v="28000" data-n="Buchanan’s Deluxe 12 anos (Garrafa)">R$ 280,00</span></div></div></li></ul></section>
+<section class="grupo"><h4 class="grupo__t">Gins</h4><ul><li class="item item--v"><div class="item__t"><h5>Beefeater London Dry</h5><p>Consulte a equipe sobre a dose</p></div><div class="vars"><div class="var"><span>Garrafa</span><span class="preco" data-id="beefeater-london-dry-garrafa" data-v="19000" data-n="Beefeater London Dry (Garrafa)">R$ 190,00</span></div></div></li>
+<li class="item item--v"><div class="item__t"><h5>Bombay Sapphire</h5></div><div class="vars"><div class="var"><span>Dose 50 ml</span><span class="preco" data-id="bombay-sapphire-dose-50-ml" data-v="2000" data-n="Bombay Sapphire (Dose 50 ml)">R$ 20,00</span></div><div class="var"><span>Garrafa</span><span class="preco" data-id="bombay-sapphire-garrafa" data-v="22500" data-n="Bombay Sapphire (Garrafa)">R$ 225,00</span></div></div></li>
+<li class="item item--v"><div class="item__t"><h5>Tanqueray London Dry</h5></div><div class="vars"><div class="var"><span>Dose 50 ml</span><span class="preco" data-id="tanqueray-london-dry-dose-50-ml" data-v="2000" data-n="Tanqueray London Dry (Dose 50 ml)">R$ 20,00</span></div><div class="var"><span>Garrafa</span><span class="preco" data-id="tanqueray-london-dry-garrafa" data-v="22000" data-n="Tanqueray London Dry (Garrafa)">R$ 220,00</span></div></div></li>
+<li class="item item--v"><div class="item__t"><h5>Tanqueray Sevilla</h5></div><div class="vars"><div class="var"><span>Dose 50 ml</span><span class="preco" data-id="tanqueray-sevilla-dose-50-ml" data-v="2200" data-n="Tanqueray Sevilla (Dose 50 ml)">R$ 22,00</span></div><div class="var"><span>Garrafa</span><span class="preco" data-id="tanqueray-sevilla-garrafa" data-v="24000" data-n="Tanqueray Sevilla (Garrafa)">R$ 240,00</span></div></div></li></ul></section>
+<section class="grupo"><h4 class="grupo__t">Vodkas</h4><ul><li class="item item--v"><div class="item__t"><h5>Smirnoff</h5></div><div class="vars"><div class="var"><span>Dose 50 ml</span><span class="preco" data-id="smirnoff-dose-50-ml" data-v="600" data-n="Smirnoff (Dose 50 ml)">R$ 6,00</span></div><div class="var"><span>Garrafa</span><span class="preco" data-id="smirnoff-garrafa" data-v="7500" data-n="Smirnoff (Garrafa)">R$ 75,00</span></div></div></li>
+<li class="item item--v"><div class="item__t"><h5>Absolut</h5></div><div class="vars"><div class="var"><span>Dose 50 ml</span><span class="preco" data-id="absolut-dose-50-ml" data-v="1500" data-n="Absolut (Dose 50 ml)">R$ 15,00</span></div><div class="var"><span>Garrafa</span><span class="preco" data-id="absolut-garrafa" data-v="15000" data-n="Absolut (Garrafa)">R$ 150,00</span></div></div></li>
+<li class="item item--v"><div class="item__t"><h5>Cîroc</h5></div><div class="vars"><div class="var"><span>Dose 50 ml</span><span class="preco" data-id="ciroc-dose-50-ml" data-v="1800" data-n="Cîroc (Dose 50 ml)">R$ 18,00</span></div><div class="var"><span>Garrafa</span><span class="preco" data-id="ciroc-garrafa" data-v="21000" data-n="Cîroc (Garrafa)">R$ 210,00</span></div></div></li></ul></section>
+<section class="grupo"><h4 class="grupo__t">Cachaças e tequila <small>Dose de 50 ml</small></h4><ul><li class="item"><div class="item__t"><h5>Ypióca 150 Anos</h5></div><span class="preco" data-id="ypioca-150-anos-dose" data-v="1000" data-n="Ypióca 150 Anos (dose)">R$ 10,00</span></li>
+<li class="item"><div class="item__t"><h5>Ypióca 160 Anos</h5></div><span class="preco" data-id="ypioca-160-anos-dose" data-v="1100" data-n="Ypióca 160 Anos (dose)">R$ 11,00</span></li>
+<li class="item"><div class="item__t"><h5>Ypióca Prata</h5></div><span class="preco" data-id="ypioca-prata-dose" data-v="700" data-n="Ypióca Prata (dose)">R$ 7,00</span></li>
+<li class="item"><div class="item__t"><h5>Pingo de Ouro</h5></div><span class="preco" data-id="pingo-de-ouro-dose" data-v="700" data-n="Pingo de Ouro (dose)">R$ 7,00</span></li>
+<li class="item"><div class="item__t"><h5>Tequila</h5></div><span class="preco" data-id="tequila-dose" data-v="1200" data-n="Tequila (dose)">R$ 12,00</span></li></ul></section>
+<section class="grupo"><h4 class="grupo__t">Aperitivos e licores <small>Dose de 50 ml</small></h4><ul><li class="item"><div class="item__t"><h5>Campari</h5></div><span class="preco" data-id="campari-dose" data-v="1000" data-n="Campari (dose)">R$ 10,00</span></li>
+<li class="item"><div class="item__t"><h5>Ballena Chocolate Caramelo</h5></div><span class="preco" data-id="ballena-chocolate-caramelo-dose" data-v="2500" data-n="Ballena Chocolate Caramelo (dose)">R$ 25,00</span></li>
+<li class="item"><div class="item__t"><h5>Martini</h5></div><span class="preco" data-id="martini-dose" data-v="900" data-n="Martini (dose)">R$ 9,00</span></li>
+<li class="item"><div class="item__t"><h5>Aperol</h5></div><span class="preco" data-id="aperol-dose" data-v="900" data-n="Aperol (dose)">R$ 9,00</span></li></ul></section></div></div>
+<div class="cat" id="c-sem-alcool" data-cat="sem-alcool"><figure class="cat__f"><img src="img/casa.webp" alt="Pátio e bar do Neblina" style="object-position:62% 50%" loading="lazy"><figcaption><h3 class="cat__t">Sem álcool</h3></figcaption></figure><div class="cat__l"><section class="grupo"><h4 class="grupo__t">Refrigerantes</h4><ul><li class="item item--v"><div class="item__t"><h5>Coca-Cola original</h5></div><div class="vars"><div class="var"><span>350 ml</span><span class="preco" data-id="coca-cola-original-350-ml" data-v="600" data-n="Coca-Cola original (350 ml)">R$ 6,00</span></div><div class="var"><span>1 L</span><span class="preco" data-id="coca-cola-original-1-l" data-v="1000" data-n="Coca-Cola original (1 L)">R$ 10,00</span></div></div></li>
+<li class="item item--v"><div class="item__t"><h5>Coca-Cola Zero</h5></div><div class="vars"><div class="var"><span>350 ml</span><span class="preco" data-id="coca-cola-zero-350-ml" data-v="600" data-n="Coca-Cola Zero (350 ml)">R$ 6,00</span></div><div class="var"><span>1 L</span><span class="preco" data-id="coca-cola-zero-1-l" data-v="1000" data-n="Coca-Cola Zero (1 L)">R$ 10,00</span></div></div></li>
+<li class="item item--v"><div class="item__t"><h5>São Geraldo</h5></div><div class="vars"><div class="var"><span>350 ml</span><span class="preco" data-id="sao-geraldo-350-ml" data-v="600" data-n="São Geraldo (350 ml)">R$ 6,00</span></div><div class="var"><span>1 L</span><span class="preco" data-id="sao-geraldo-1-l" data-v="1000" data-n="São Geraldo (1 L)">R$ 10,00</span></div></div></li>
+<li class="item"><div class="item__t"><h5>São Geraldo Zero</h5><p>1 L</p></div><span class="preco" data-id="sao-geraldo-zero" data-v="1000" data-n="São Geraldo Zero">R$ 10,00</span></li>
+<li class="item"><div class="item__t"><h5>Fanta Laranja</h5><p>350 ml</p></div><span class="preco" data-id="fanta-laranja" data-v="600" data-n="Fanta Laranja">R$ 6,00</span></li>
+<li class="item"><div class="item__t"><h5>Fanta Uva</h5><p>350 ml</p></div><span class="preco" data-id="fanta-uva" data-v="600" data-n="Fanta Uva">R$ 6,00</span></li>
+<li class="item"><div class="item__t"><h5>Sprite original</h5><p>Lata</p></div><span class="preco" data-id="sprite-original" data-v="600" data-n="Sprite original">R$ 6,00</span></li>
+<li class="item"><div class="item__t"><h5>Sprite sem açúcar</h5><p>Lata</p></div><span class="preco" data-id="sprite-sem-acucar" data-v="600" data-n="Sprite sem açúcar">R$ 6,00</span></li>
+<li class="item"><div class="item__t"><h5>Sprite Lemon Fresh</h5><p>510 ml</p></div><span class="preco" data-id="sprite-lemon-fresh" data-v="800" data-n="Sprite Lemon Fresh">R$ 8,00</span></li>
+<li class="item"><div class="item__t"><h5>Schweppes Citrus limão</h5><p>350 ml</p></div><span class="preco" data-id="schweppes-citrus-limao" data-v="700" data-n="Schweppes Citrus limão">R$ 7,00</span></li>
+<li class="item"><div class="item__t"><h5>Schweppes Água Tônica</h5><p>350 ml</p></div><span class="preco" data-id="schweppes-agua-tonica" data-v="800" data-n="Schweppes Água Tônica">R$ 8,00</span></li></ul></section>
+<section class="grupo"><h4 class="grupo__t">Sucos Del Valle</h4><ul><li class="item"><div class="item__t"><h5>Uva</h5></div><span class="preco" data-id="uva-suco-del-valle" data-v="700" data-n="Uva (suco Del Valle)">R$ 7,00</span></li>
+<li class="item"><div class="item__t"><h5>Limonada</h5></div><span class="preco" data-id="limonada-suco-del-valle" data-v="700" data-n="Limonada (suco Del Valle)">R$ 7,00</span></li>
+<li class="item"><div class="item__t"><h5>Pêssego</h5></div><span class="preco" data-id="pessego-suco-del-valle" data-v="700" data-n="Pêssego (suco Del Valle)">R$ 7,00</span></li>
+<li class="item"><div class="item__t"><h5>Maracujá</h5></div><span class="preco" data-id="maracuja-suco-del-valle" data-v="700" data-n="Maracujá (suco Del Valle)">R$ 7,00</span></li></ul></section>
+<section class="grupo"><h4 class="grupo__t">Águas, chá e energia</h4><ul><li class="item"><div class="item__t"><h5>Água mineral sem gás</h5><p>500 ml</p></div><span class="preco" data-id="agua-mineral-sem-gas" data-v="400" data-n="Água mineral sem gás">R$ 4,00</span></li>
+<li class="item"><div class="item__t"><h5>Água mineral com gás</h5><p>500 ml</p></div><span class="preco" data-id="agua-mineral-com-gas" data-v="450" data-n="Água mineral com gás">R$ 4,50</span></li>
+<li class="item"><div class="item__t"><h5>Chá gelado de limão</h5></div><span class="preco" data-id="cha-gelado-de-limao" data-v="600" data-n="Chá gelado de limão">R$ 6,00</span></li>
+<li class="item"><div class="item__t"><h5>Powerade</h5><p>500 ml</p></div><span class="preco" data-id="powerade" data-v="800" data-n="Powerade">R$ 8,00</span></li>
+<li class="item"><div class="item__t"><h5>Red Bull</h5><p>250 ml</p></div><span class="preco" data-id="red-bull" data-v="1700" data-n="Red Bull">R$ 17,00</span></li></ul></section></div></div><p class="vazio" id="vazio" hidden>Nada com esse nome no cardápio. Tente outra palavra.</p></div>
+  <p class="cx card__nota">Preços de dezembro de 2026. Serviço de 10%, opcional. Bebida alcoólica só para maiores de 18 anos. Se beber, não dirija.</p>
+</section>
+
+<section class="bar" aria-labelledby="t-bar">
+  <div class="cx"><h2 id="t-bar">O bar fica aceso até as&nbsp;23h</h2></div>
+  <div class="paineis" id="paineis">
+    <a class="painel on" href="#c-drinks" data-ir="drinks"><img src="img/drinks.webp" alt="" loading="lazy"><span><b>Drinks</b><i>Da casa, clássicos e sem álcool, a partir de R$&nbsp;15,00</i></span></a>
+    <a class="painel" href="#c-vinhos" data-ir="vinhos"><img src="img/vinho.webp" alt="" loading="lazy"><span><b>Vinhos</b><i>Garrafas a partir de R$&nbsp;35,00</i></span></a>
+    <a class="painel" href="#c-cervejas" data-ir="cervejas"><img src="img/chope-vinho-c.webp" alt="" loading="lazy"><span><b>Chopes</b><i>Lager, Pilsen e de vinho, a partir de R$&nbsp;10,00</i></span></a>
+    <a class="painel" href="#c-destilados" data-ir="destilados"><img src="img/copos.webp" alt="" loading="lazy"><span><b>Destilados</b><i>Em dose ou garrafa</i></span></a>
+  </div>
+</section>
+
+<section class="noite" id="musica" aria-labelledby="t-musica">
+  <div class="cx noite__g">
+    <h2 id="t-musica">Noites de música</h2>
+    <div id="agenda">
+      <article class="show" data-data="2026-12-31"><p class="show__d"><b>31</b><span>dezembro, 21h</span></p><div><h3>Réveillon Neblina</h3><p>Com a banda Código de Barras, em formato acústico. Valores e mesas para essa noite são tratados direto com a casa.</p><a class="botao" href="https://ig.me/m/neblinaaratuba" target="_blank" rel="noopener" data-direct>Falar com a casa</a></div></article>
+      <article class="show show--vazio" id="sem-show" hidden><div><h3>Próxima atração</h3><p>A programação sai primeiro no Instagram da casa.</p><a class="botao" href="https://www.instagram.com/neblinaaratuba/" target="_blank" rel="noopener">Ver a programação</a></div></article>
+      <p class="noite__p">Nos dias de apresentação, o couvert artístico é de R$&nbsp;10,00 por pessoa.</p>
+    </div>
+  </div>
+</section>
+
+<section class="casa" id="casa" aria-labelledby="t-casa">
+  <figure class="casa__f"><img src="img/casa.webp" width="977" height="476" loading="lazy" alt="Mesas de madeira no pátio do Neblina Lounge, com o bar e o letreiro iluminado ao fundo"></figure>
+  <div class="casa__t"><h2 id="t-casa">Pátio aberto, sem&nbsp;pressa</h2>
+    <p>Mesas de madeira ao ar livre, parede de pedra e o bar à vista. Lugar para um almoço longo ou para emendar a noite.</p>
+    <ul><li>Seu pet é bem-vindo</li><li>Pode trazer seu vinho, com rolha de R$&nbsp;50,00</li><li>Pix, dinheiro, crédito e débito</li><li>Nota 5,0 no Google, em 3 avaliações até 27/12/2026. <a href="https://www.google.com/maps/search/?api=1&amp;query=Neblina%20Lounge%20Aratuba%20CE" target="_blank" rel="noopener">Ler&nbsp;avaliações</a></li></ul></div>
+</section>
+</main>
+
+<footer class="rodape" id="visite">
+  <div class="cx">
+    <div class="rodape__a"><h2>Sua mesa na&nbsp;serra</h2><button type="button" class="botao" data-mesa>Reservar mesa</button></div>
+    <div class="rodape__g">
+      <img class="rodape__m" src="img/logo-marfim.webp" width="528" height="360" loading="lazy" alt="Neblina Lounge">
+      <section><h3>Endereço</h3><p>Travessa Silveira Góes<br>Shopping Doca Mall<br>Aratuba, CE, 62762-000</p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Neblina%20Lounge%2C%20Aratuba%20CE" target="_blank" rel="noopener">Traçar a rota</a></section>
+      <section><h3>Horário</h3><p>Quarta a domingo, 11h às 23h<br>Segunda e terça, fechado</p><p class="aviso" data-ate="2027-01-02">Dia 1º/01 fechado. Dia 2/01, a partir das 16h.</p></section>
+      <section><h3>Contato</h3><a href="https://ig.me/m/neblinaaratuba" target="_blank" rel="noopener">Mensagem no Direct</a><a href="https://www.instagram.com/neblinaaratuba/" target="_blank" rel="noopener">@neblinaaratuba</a></section>
+    </div>
+    <div class="rodape__f"><p>Neblina Lounge, Aratuba, Ceará</p><p><a href="https://glowpages.com.br" target="_blank" rel="noopener">Feita pela Glow Pages</a></p></div>
+  </div>
+</footer>
+
+<div class="barra" id="barra"><button type="button" class="botao" data-mesa><span id="barra-t">Reservar mesa</span></button><a class="botao botao--linha" href="#cardapio">Cardápio</a></div>
+<p class="fala" id="fala" role="status"></p>
+
+<dialog class="mesa" id="mesa" aria-labelledby="t-mesa">
+  <form method="dialog" id="form" novalidate>
+    <header><h2 id="t-mesa">Sua mesa</h2><button type="button" class="seta" id="mesa-x" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+    <div class="mesa__r">
+      <fieldset class="quando"><legend>Quando</legend>
+        <label>Dia<select id="m-dia"></select></label><label>Horário<select id="m-hora"></select></label>
+        <div class="conta"><span id="l-pes">Pessoas</span><span class="passo" role="group" aria-labelledby="l-pes"><button type="button" data-pes="-1" aria-label="Menos uma pessoa">−</button><output id="m-pes">2</output><button type="button" data-pes="1" aria-label="Mais uma pessoa">+</button></span></div>
+        <label class="largo">Seu nome<input id="m-nome" autocomplete="given-name" maxlength="60"></label></fieldset>
+      <section class="escolhas"><h3>O que vão pedir</h3><ul id="m-itens"></ul><p id="m-nada">Opcional. Some pratos no cardápio para ter uma ideia do valor.</p></section>
+      <section class="soma" id="m-soma" hidden><p><span>Consumo</span><b id="s-sub"></b></p>
+        <label><input type="checkbox" id="s-serv" checked><span>Serviço de 10%, opcional</span><b id="s-serv-v"></b></label>
+        <label><input type="checkbox" id="s-couv"><span>Couvert, se houver música</span><b id="s-couv-v"></b></label>
+        <p class="soma__t"><span>Estimativa</span><b id="s-tot"></b></p><p class="soma__p"><span>Por pessoa</span><b id="s-pp"></b></p></section>
+      <div class="copia" id="copia" hidden><label>Mensagem para colar<textarea id="m-texto" rows="7" readonly></textarea></label><a href="https://ig.me/m/neblinaaratuba" target="_blank" rel="noopener">Abrir o Direct do Neblina</a></div>
+    </div>
+    <footer><p id="m-erro" role="alert"></p><button type="submit" class="botao" id="m-envia">Copiar pedido e abrir o Instagram</button><p class="mesa__n" id="m-nota">Cole a mensagem no Direct. A mesa só está reservada quando a casa confirmar.</p></footer>
+  </form>
+</dialog>
+<script src="js/config.js"></script><script src="js/app.js" defer></script>
+<script src="js/cena.js" defer></script>
+</body>
+</html>
